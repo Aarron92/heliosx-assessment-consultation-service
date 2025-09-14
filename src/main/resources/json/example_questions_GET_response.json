@@ -1,0 +1,49 @@
+[
+  {
+    "id": "d47a4180-65aa-42ec-a945-5fd21dec0539",
+    "medicalCondition": "ALLERGY",
+    "questionText": "Are you allergic to the Genovian Pear?",
+    "questionType": "CLOSED",
+    "closedQuestionsOptions": ["Yes", "No"],
+    "disqualifyingAnswer": "No",
+    "disqualifyingReason": "This medication is intended only for use in treating allergies to the Genovian Pear",
+    "isMandatory": true
+  },
+  {
+    "id": "b693ef3c-9ded-47e4-b905-90d0979c4bcc",
+    "medicalCondition": "ALLERGY",
+    "questionText": "Are you at least 18 years old?",
+    "questionType": "CLOSED",
+    "closedQuestionsOptions": ["Yes", "No"],
+    "disqualifyingAnswer": "No",
+    "disqualifyingReason": "This medication is not suitable for anyone under the age of 18 years",
+    "isMandatory": true
+  },
+  {
+    "id": "5b381f9f-b67d-41be-9f13-0eac2f35c7ef",
+    "medicalCondition": "ALLERGY",
+    "questionText": "Are you currently pregnant or breastfeeding?",
+    "questionType": "CLOSED",
+    "closedQuestionsOptions": ["Yes", "No"],
+    "disqualifyingAnswer": "Yes",
+    "disqualifyingReason": "This medication is not suitable for women who are pregnant or breastfeeding",
+    "isMandatory": true
+  },
+  {
+    "id": "e57a4180-65aa-42ec-a945-5fd21dec0540",
+    "medicalCondition": "ALLERGY",
+    "questionText": "Please describe the main symptoms of your allergies e.g running nose, dry mouth, difficulty breathing",
+    "questionType": "OPEN",
+    "isMandatory": true
+  },
+  {
+    "id": "2f499a79-b528-4b34-8da0-559f7a9290ba",
+    "medicalCondition": "MIGRAINE",
+    "questionText": "Have you ever been diagnosed with depression or an anxiety disorder?",
+    "questionType": "CLOSED",
+    "closedQuestionsOptions": ["Yes", "No"],
+    "disqualifyingAnswer": "Yes",
+    "disqualifyingReason": "This medication is not suitable for people who have been diagnosed with depression or anxiety",
+    "isMandatory": true
+  }
+]
