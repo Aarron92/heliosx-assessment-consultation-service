@@ -62,8 +62,7 @@ list of disqualifying reasons is also provided
 1. Clone the repository from git, or download the project:
 
 ```bash
-  git clone https://github.com/aarron92/consultation-service.git
-  cd consultation-service
+  git clone https://github.com/Aarron92/heliosx-assessment-consultation-service.git
 ```
 
 2. Build the project using Maven. You can use the in-built Maven view in an IDE such
